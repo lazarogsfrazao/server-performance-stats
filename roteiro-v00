@@ -1,0 +1,13 @@
+Preciso dos seguintes dados:
+  -1.Uso total da CPU;
+  -2.Uso total de memória;
+  -3.Utilização total do disco;
+  -4.Classificar os processos.
+Para isso necessito saber:
+  -1.Quais ferramentas padrão do sistema expõem cada métrica;
+  -2.como os arquivos do sistema representam o estado da máquina.
+      -1.Execução de comandos e captura de saída;
+
+      -2.Manipulação e filtragem de texto no terminal;
+
+      -3.Variáveis, formatação de saída e permissões de execução.
